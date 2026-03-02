@@ -1,0 +1,174 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Poppins:wght@400;700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Barlow Semi Condensed", "Barlow", sans-serif;
+}
+body {
+  min-height: 100vh;
+  /* max-width: 600px; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: hsl(0, 0%, 81%);
+}
+.container {
+  max-width: 1400px;
+  /* background-color: rgb(192, 218, 209); */
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-areas:
+    "daniel daniel jonathon kira"
+    "jeanette patrick patrick kira";
+  gap: 20px;
+}
+.daniel {
+  background-image: url("images/bg-pattern-quotation.svg");
+  background-size: 120px;
+  background-repeat: no-repeat;
+  background-position: top 0% right 15%;
+  grid-area: daniel;
+  background-color: hsl(263, 55%, 52%);
+  padding: 35px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.daniel .img {
+  display: flex;
+  gap: 20px;
+}
+.daniel .img img {
+  height: 40px;
+  width: 40px;
+  border: 2px solid hsl(264, 26%, 79%);
+  border-radius: 50%;
+}
+.name {
+  color: hsl(0, 0%, 100%);
+  font-weight: 300;
+}
+.status {
+  color: hsl(0, 0%, 100%);
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+.job-of {
+  font-size: 20px;
+  font-weight: 500;
+  color: white;
+  margin-bottom: 15px;
+}
+.thought {
+  color: hsl(214, 17%, 92%);
+  font-weight: 300;
+}
+.jonathon {
+  grid-area: jonathon;
+  background-color: hsl(217, 19%, 35%);
+  padding: 20px;
+  overflow: hidden;
+  border-radius: 10px;
+  /* display: flex; */
+}
+.jonathon .img {
+  display: flex;
+  gap: 10px;
+}
+.jonathon .img img {
+  height: 40px;
+  width: 40px;
+  border: 2px solid hsl(0, 0%, 100%);
+  border-radius: 50%;
+}
+.kira {
+  grid-area: kira;
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.kira .name,
+.status {
+  color: hsl(217, 19%, 35%);
+}
+.kira .job-of,
+.kira .thought {
+  color: hsl(217, 19%, 35%);
+}
+.kira .img {
+  display: flex;
+  gap: 10px;
+}
+.kira .img img {
+  height: 40px;
+  width: 40px;
+  border: 2px solid hsl(0, 0%, 100%);
+  border-radius: 50%;
+}
+.jeanette {
+  grid-area: jeanette;
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.jeanette .name {
+  color: hsl(217, 19%, 35%);
+}
+.jeanette .status {
+  color: hsl(217, 19%, 35%);
+}
+.jeanette .img {
+  display: flex;
+  gap: 10px;
+}
+.jeanette .img img {
+  height: 40px;
+  width: 40px;
+  border: 2px solid hsl(0, 100%, 86%);
+  border-radius: 50%;
+}
+.jeanette .job-of {
+  color: hsl(219, 29%, 14%);
+}
+.jeanette .thought {
+  color: hsl(219, 29%, 14%);
+}
+.patrick {
+  grid-area: patrick;
+  background-color: hsl(219, 29%, 14%);
+  padding: 20px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.patrick .job-of,
+.thought {
+  color: hsl(0, 0%, 81%);
+}
+.patrick .img {
+  display: flex;
+  gap: 10px;
+}
+.patrick .img img {
+  height: 40px;
+  width: 40px;
+  border: 2px solid hsl(0, 0%, 100%);
+  border-radius: 50%;
+}
+@media (max-width: 900px) {
+  .container {
+    margin: 50px;
+    /* ৪ কলামের বদলে ১ কলাম করে দেওয়া হলো */
+    grid-template-columns: 1fr;
+
+    /* গ্রিড এরিয়াগুলোকে একটার নিচে একটা সাজানো হলো */
+    grid-template-areas:
+      "daniel"
+      "jonathon"
+      "jeanette"
+      "patrick"
+      "kira";
+  }
+}
